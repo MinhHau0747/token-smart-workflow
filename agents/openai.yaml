@@ -1,0 +1,4 @@
+interface:
+  display_name: "Token Smart Workflow"
+  short_description: "Scale code review and testing to task risk"
+  default_prompt: "Use $token-smart-workflow to complete this change with focused context and risk-based verification."
